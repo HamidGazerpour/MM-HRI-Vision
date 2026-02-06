@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+leoenv/
+
+# Caches / tooling
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+build/
+dist/
+pointnet2_ops/build/
+
+# ML outputs / weights
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
